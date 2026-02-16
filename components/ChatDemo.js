@@ -52,7 +52,7 @@ export default function ChatDemo() {
     <div style={{ maxWidth: 700, margin: "0 auto", padding: 16 }}>
       <h1>Botrygg Kundtjänstbot</h1>
       <p style={{ color: "#555" }}>
-        Tränad på FAQ och importerade dokument (PDF/Word). Beskriver även egen felsökning steg för steg.
+        Tränad på FAQ, importerade dokument (PDF/Word) och innehåll från botrygg.se. Beskriver även egen felsökning steg för steg.
       </p>
 
       <div

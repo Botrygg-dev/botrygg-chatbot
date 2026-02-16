@@ -5,7 +5,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "ingest": "python scripts/ingest_docs.py"
+    "ingest:docs": "python scripts/ingest_docs.py",
+    "ingest:site": "python scripts/ingest_botrygg_site.py",
+    "ingest": "npm run ingest:docs && npm run ingest:site"
   },
   "dependencies": {
     "next": "13.4.12",

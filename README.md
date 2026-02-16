@@ -5,6 +5,7 @@ En Next.js-baserad chatbot för kundtjänst på hemsidan.
 ## Funktioner
 - Svarar på frågor utifrån `data/faq.json`.
 - Läser importerade PDF/Word-dokument (konverterade till text i `data/knowledge/`).
+- Tränas på webbplatsinnehåll från `www.botrygg.se` via sitemap-crawl till `data/knowledge/site/`.
 - Ger steg-för-steg-felsökning för vanliga hyresgästproblem innan felanmälan.
 - Loggar frågor/svar till `public/chat-log.json` för uppföljning i admin-vyn (`/admin`).
 
@@ -38,8 +39,29 @@ Redigera `data/faq.json` och lägg till frågor/svar i formatet:
 1. Lägg dokument i `data/source-docs/` (`.pdf`, `.docx` eller `.txt`).
 2. Kör import:
    ```bash
-   npm run ingest
+   npm run ingest:docs
    ```
 3. Scriptet extraherar text till `data/knowledge/*.txt`.
 
-Chatbotens API (`/api/chatbot`) hämtar relevanta utdrag från FAQ + importerad kunskap för varje fråga.
+## Träna boten på hela botrygg.se
+Kör crawlern som hämtar URL:er från sitemap och sparar sidtexter lokalt:
+```bash
+npm run ingest:site
+```
+
+Valfritt testläge med begränsning:
+```bash
+python scripts/ingest_botrygg_site.py --max-pages 20
+```
+
+Efter körning finns:
+- sidtexter i `data/knowledge/site/*.txt`
+- sammanställning i `data/knowledge/site/manifest.json`
+
+## Full ingest
+Kör båda importer i en följd:
+```bash
+npm run ingest
+```
+
+Chatbotens API (`/api/chatbot`) hämtar relevanta utdrag från FAQ + dokument + webbplatsmaterial för varje fråga.
