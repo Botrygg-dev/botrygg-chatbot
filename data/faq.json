@@ -1,0 +1,32 @@
+[
+  {
+    "id": "parkering-1",
+    "topic": "Parkering",
+    "question": "Hur ansöker jag om parkeringsplats?",
+    "answer": "Du ansöker via Mina sidor under Parkering. Ange registreringsnummer och önskat område. Bekräftelse skickas via e-post inom 3 arbetsdagar."
+  },
+  {
+    "id": "andrahand-1",
+    "topic": "Andrahandsuthyrning",
+    "question": "Vad krävs för andrahandsuthyrning?",
+    "answer": "Andrahandsuthyrning kräver skriftligt godkännande i förväg. Skicka in ansökan med skäl, tidsperiod och kontaktuppgifter till andrahandshyresgästen."
+  },
+  {
+    "id": "fel-vatten-1",
+    "topic": "Felanmälan",
+    "question": "Vad gör jag om det är stopp i avloppet?",
+    "answer": "Börja med att rensa vattenlås och använd vaskrensare. Undvik kemikalier. Om problemet kvarstår efter egen felsökning, gör en felanmälan via Mina sidor eller kundtjänst."
+  },
+  {
+    "id": "fel-varme-1",
+    "topic": "Felanmälan",
+    "question": "Elementet är kallt, vad kan jag göra själv?",
+    "answer": "Kontrollera att termostaten står öppet, att möbler inte blockerar elementet och lufta elementet försiktigt. Om flera element är kalla samtidigt, gör felanmälan."
+  },
+  {
+    "id": "inflytt-1",
+    "topic": "Inflytt",
+    "question": "När får jag nycklarna vid inflytt?",
+    "answer": "Nycklar lämnas normalt ut på tillträdesdagen efter kl. 12:00 när första hyran är registrerad som betald."
+  }
+]

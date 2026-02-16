@@ -1,0 +1,14 @@
+[Dokument: Driftguide för hyresgäster]
+Om internet inte fungerar:
+1. Kontrollera ström till router och mediaomvandlare.
+2. Starta om utrustningen genom att dra ur strömmen i 30 sekunder.
+3. Kontrollera att bredbandskabel sitter i rätt uttag.
+4. Testa med annan enhet.
+Om problemet kvarstår, kontakta kundtjänst och uppge lägenhetsnummer.
+
+Om kylskåpet inte kyler:
+1. Kontrollera temperaturinställning (rekommenderat +4 grader).
+2. Avfrosta om det finns mycket isbildning.
+3. Kontrollera att dörrlisten sluter tätt.
+4. Dammsug bakom kylskåpet för bättre ventilation.
+Vid fortsatt problem: gör felanmälan.
